@@ -1,0 +1,17 @@
+websocket-client==1.8.0
+qrcode==8.2
+Pillow==13.0.0
+bleak==1.1.1
+websockets==15.0.1
+lz4==4.4.5
+pefile==2023.2.7
+colorama==0.4.6
+typing_extensions==4.16.0
+winrt-runtime==3.2.1; sys_platform == 'win32'
+winrt-Windows.Devices.Bluetooth==3.2.1; sys_platform == 'win32'
+winrt-Windows.Devices.Bluetooth.Advertisement==3.2.1; sys_platform == 'win32'
+winrt-Windows.Devices.Bluetooth.GenericAttributeProfile==3.2.1; sys_platform == 'win32'
+winrt-Windows.Devices.Enumeration==3.2.1; sys_platform == 'win32'
+winrt-Windows.Foundation==3.2.1; sys_platform == 'win32'
+winrt-Windows.Foundation.Collections==3.2.1; sys_platform == 'win32'
+winrt-Windows.Storage.Streams==3.2.1; sys_platform == 'win32'
