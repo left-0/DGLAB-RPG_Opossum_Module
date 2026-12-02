@@ -1,0 +1,43 @@
+# Personal state and generated pairing credentials
+settings.json
+settings.json.tmp
+**/settings.json
+**/settings.json.tmp
+配置备份/
+**/配置备份/
+第三方组件/
+**/第三方组件/
+音频试听/
+*.log
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+
+# Build output, local Python environments and decoded game resources
+.venv/
+.build-deps/
+build/
+dist/
+发布版/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+*.pdb
+DGLAB-RPG_可播放音频/
+**/.dglab-*/
+**/DGLAB-*.config
+**/DungeonTextBridgeConfig.js
+
+# Audio content belongs to the respective game/user
+*.wav
+*.ogg
+*.m4a
+*.mp3
+*.rpgmvo
+*.ogg_
+*.m4a_
+
+# Keep the portable build spec, approved assets and native runtime bridges tracked.
