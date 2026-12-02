@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-03",
+  "source": "https://pypi.org/pypi/{name}/{version}/json",
+  "packages": [
+    {
+      "name": "altgraph",
+      "version": "0.17.5",
+      "advisories": []
+    },
+    {
+      "name": "bleak",
+      "version": "1.1.1",
+      "advisories": []
+    },
+    {
+      "name": "colorama",
+      "version": "0.4.6",
+      "advisories": []
+    },
+    {
+      "name": "lz4",
+      "version": "4.4.5",
+      "advisories": []
+    },
+    {
+      "name": "packaging",
+      "version": "26.4",
+      "advisories": []
+    },
+    {
+      "name": "pefile",
+      "version": "2023.2.7",
+      "advisories": []
+    },
+    {
+      "name": "pillow",
+      "version": "13.0.0",
+      "advisories": []
+    },
+    {
+      "name": "pyinstaller",
+      "version": "6.16.0",
+      "advisories": []
+    },
+    {
+      "name": "pyinstaller-hooks-contrib",
+      "version": "2026.8",
+      "advisories": []
+    },
+    {
+      "name": "pywin32-ctypes",
+      "version": "0.2.3",
+      "advisories": []
+    },
+    {
+      "name": "qrcode",
+      "version": "8.2",
+      "advisories": []
+    },
+    {
+      "name": "setuptools",
+      "version": "84.2.1",
+      "advisories": []
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "advisories": []
+    },
+    {
+      "name": "websockets",
+      "version": "15.0.1",
+      "advisories": []
+    },
+    {
+      "name": "websocket-client",
+      "version": "1.8.0",
+      "advisories": []
+    },
+    {
+      "name": "winrt-runtime",
+      "version": "3.2.1",
+      "advisories": []
+    },
+    {
+      "name": "winrt-Windows.Devices.Bluetooth",
+      "version": "3.2.1",
+      "advisories": []
+    },
+    {
+      "name": "winrt-Windows.Devices.Bluetooth.Advertisement",
+      "version": "3.2.1",
+      "advisories": []
+    },
+    {
+      "name": "winrt-Windows.Devices.Bluetooth.GenericAttributeProfile",
+      "version": "3.2.1",
+      "advisories": []
+    },
+    {
+      "name": "winrt-Windows.Devices.Enumeration",
+      "version": "3.2.1",
+      "advisories": []
+    },
+    {
+      "name": "winrt-Windows.Foundation",
+      "version": "3.2.1",
+      "advisories": []
+    },
+    {
+      "name": "winrt-Windows.Foundation.Collections",
+      "version": "3.2.1",
+      "advisories": []
+    },
+    {
+      "name": "winrt-Windows.Storage.Streams",
+      "version": "3.2.1",
+      "advisories": []
+    }
+  ],
+  "checked": 23,
+  "errors": 0,
+  "affectedPackages": 0
+}

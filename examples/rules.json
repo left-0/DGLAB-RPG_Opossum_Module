@@ -1,0 +1,31 @@
+{
+  "format": "DungeonBridgeRules/v1",
+  "game": "示例游戏",
+  "rules": [
+    {
+      "name": "示例文字",
+      "source": "dialogue",
+      "keywords": ["任务完成", "战斗胜利"],
+      "channel": "AB",
+      "intensity": 5,
+      "durationMs": 1000,
+      "cooldownMs": 0,
+      "priority": 0,
+      "enabled": false
+    },
+    {
+      "name": "示例音频",
+      "source": "audio",
+      "audioName": "Decision1",
+      "channel": "AB",
+      "intensity": 5,
+      "durationMs": "s-d",
+      "cooldownMs": 0,
+      "priority": 0,
+      "waveformId": "loudness",
+      "loudnessContrast": 2.0,
+      "loudnessReleaseMs": 10,
+      "enabled": false
+    }
+  ]
+}

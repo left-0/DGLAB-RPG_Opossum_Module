@@ -1,0 +1,67 @@
+[
+  {
+    "file": "cocos-runtime/cocos-imports.json",
+    "sha256": "444081f8abbd8791990842443368e975323939b7f2b264a277b661b1fb666e99",
+    "size": 687
+  },
+  {
+    "file": "cocos-runtime/dglabcocos.dll",
+    "sha256": "9a733aeee44236e54510c9ce3044be98f3d20fa0537f783e86a829d4468d83cb",
+    "size": 35328
+  },
+  {
+    "file": "heal-audio-runtime/dglab-heal-audio.dll",
+    "sha256": "9ece60a759ae35a4a1ce82d1fd853e29b2ca9a2b93ec788f21af21cef4468831",
+    "size": 27136
+  },
+  {
+    "file": "kawagoe-runtime/lua5.1.dll",
+    "sha256": "05d96085cc51fbc915c3cc3a59cee7931c061b92ab49d4ee138affbfbb44bb92",
+    "size": 218112
+  },
+  {
+    "file": "kurea-runtime/Dglab.Kurea.dll",
+    "sha256": "ed8ba7d50b886fd69571d5d8deda2a0377ddb28db231c6a27e913408a2a7834e",
+    "size": 9728
+  },
+  {
+    "file": "kurea-runtime/KureaPatcher.exe",
+    "sha256": "5fe1b222a41246c82ed3dc0066a362e31fbbe079156d659bb6d58b1c554a4ea7",
+    "size": 9728
+  },
+  {
+    "file": "kurea-runtime/Mono.Cecil-LICENSE.txt",
+    "sha256": "13d58ecbed676511c0c4c4009bff107025e50007ff5e7901dc562700ec62509e",
+    "size": 1098
+  },
+  {
+    "file": "kurea-runtime/Mono.Cecil.dll",
+    "sha256": "c41bdb9ffd3c5f6e17d2382c1012d73703e035e3f1100245fdd4e08c8dc6eb5b",
+    "size": 363008
+  },
+  {
+    "file": "unity-runtime/Dglab.UnityAudio.dll",
+    "sha256": "1e4ccbd0811d8c324f094ac62fd46902629d98730d3b8874f4e6ffcd485a7926",
+    "size": 12288
+  },
+  {
+    "file": "unity-runtime/Mono.Cecil-LICENSE.txt",
+    "sha256": "13d58ecbed676511c0c4c4009bff107025e50007ff5e7901dc562700ec62509e",
+    "size": 1098
+  },
+  {
+    "file": "unity-runtime/Mono.Cecil.dll",
+    "sha256": "c41bdb9ffd3c5f6e17d2382c1012d73703e035e3f1100245fdd4e08c8dc6eb5b",
+    "size": 363008
+  },
+  {
+    "file": "unity-runtime/UnityAudioPatcher.exe",
+    "sha256": "d2b923a27cdbd0818380cc7b250973d59ae284c437bda963ef90fbed58114384",
+    "size": 10240
+  },
+  {
+    "file": "yaku-runtime/Dglab.Yaku.dll",
+    "sha256": "edfff0e05f40256c30db17a9c690c22ed7f555a43459b235bbd5ed0305678429",
+    "size": 19456
+  }
+]
